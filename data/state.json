@@ -1,38 +1,34 @@
 {
  "lastSlot": "2026-11-20 18",
  "dayOpen": {
-  "at": "2026-11-21T21:36:11.514Z",
-  "date": "2026-11-21",
+  "at": "2026-11-23T20:04:18.160Z",
+  "date": "2026-11-23",
   "spot": {
    "XAG": {
-    "mid": 37.335,
+    "mid": 39.58,
     "source": "tavex"
    },
    "XAU": {
-    "mid": 3213.1,
+    "mid": 3339.5,
     "source": "tavex"
    },
    "XPT": {
-    "mid": 1187.06,
+    "mid": 1220.52,
     "source": "tavex"
    }
   },
   "products": {
    "tavex-gold-1g-subscription": {
-    "sell": 118,
-    "buy": 107
-   },
-   "tavex-silver-maple-1oz": {
-    "sell": 51.86,
-    "buy": 39.81
+    "sell": 123,
+    "buy": 111
    },
    "tavex-gold-0.25g": {
-    "sell": 31,
-    "buy": 31
+    "sell": 32,
+    "buy": 32
    },
-   "tavex-platinum-kangaroo-1oz": {
-    "sell": null,
-    "buy": 1362
+   "tavex-silver-maple-1oz": {
+    "sell": 54.68,
+    "buy": 41.98
    },
    "topgold-gold-0.5g-valcambi": {
     "sell": 82,
@@ -49,43 +45,43 @@
    "topgold-platinum-kangaroo-1oz": {
     "sell": 1816,
     "buy": 1711
+   },
+   "tavex-platinum-kangaroo-1oz": {
+    "sell": null,
+    "buy": 1400
    }
   },
   "errors": []
  },
  "last": {
-  "at": "2026-11-21T21:36:11.514Z",
-  "date": "2026-11-21",
+  "at": "2026-11-23T20:04:18.160Z",
+  "date": "2026-11-23",
   "spot": {
    "XAG": {
-    "mid": 37.335,
+    "mid": 39.58,
     "source": "tavex"
    },
    "XAU": {
-    "mid": 3213.1,
+    "mid": 3339.5,
     "source": "tavex"
    },
    "XPT": {
-    "mid": 1187.06,
+    "mid": 1220.52,
     "source": "tavex"
    }
   },
   "products": {
    "tavex-gold-1g-subscription": {
-    "sell": 118,
-    "buy": 107
-   },
-   "tavex-silver-maple-1oz": {
-    "sell": 51.86,
-    "buy": 39.81
+    "sell": 123,
+    "buy": 111
    },
    "tavex-gold-0.25g": {
-    "sell": 31,
-    "buy": 31
+    "sell": 32,
+    "buy": 32
    },
-   "tavex-platinum-kangaroo-1oz": {
-    "sell": null,
-    "buy": 1362
+   "tavex-silver-maple-1oz": {
+    "sell": 54.68,
+    "buy": 41.98
    },
    "topgold-gold-0.5g-valcambi": {
     "sell": 82,
@@ -102,9 +98,13 @@
    "topgold-platinum-kangaroo-1oz": {
     "sell": 1816,
     "buy": 1711
+   },
+   "tavex-platinum-kangaroo-1oz": {
+    "sell": null,
+    "buy": 1400
    }
   },
   "errors": []
  },
- "summarySentOn": "2026-11-21"
+ "summarySentOn": "2026-11-23"
 }
