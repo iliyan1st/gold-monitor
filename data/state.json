@@ -1,38 +1,38 @@
 {
- "lastSlot": "2026-11-20 18",
+ "lastSlot": "2026-12-04 18",
  "dayOpen": {
-  "at": "2026-11-30T21:13:55.599Z",
-  "date": "2026-11-30",
+  "at": "2026-12-04T16:52:54.137Z",
+  "date": "2026-12-04",
   "spot": {
    "XAG": {
-    "mid": 39.55,
-    "source": "tavex"
-   },
-   "XAU": {
-    "mid": 3333.85,
+    "mid": 42.665,
     "source": "tavex"
    },
    "XPT": {
-    "mid": 1207.75,
+    "mid": 1265.76,
+    "source": "tavex"
+   },
+   "XAU": {
+    "mid": 3475.45,
     "source": "tavex"
    }
   },
   "products": {
+   "tavex-silver-maple-1oz": {
+    "sell": 60.82,
+    "buy": 45.55
+   },
    "tavex-gold-1g-subscription": {
-    "sell": 122,
-    "buy": 111
+    "sell": 127,
+    "buy": 116
+   },
+   "tavex-gold-0.25g": {
+    "sell": 33,
+    "buy": 33
    },
    "tavex-platinum-kangaroo-1oz": {
     "sell": null,
-    "buy": 1385
-   },
-   "tavex-gold-0.25g": {
-    "sell": 32,
-    "buy": 32
-   },
-   "tavex-silver-maple-1oz": {
-    "sell": 56.44,
-    "buy": 42.27
+    "buy": 1453
    },
    "topgold-gold-0.5g-valcambi": {
     "sell": 82,
@@ -54,38 +54,38 @@
   "errors": []
  },
  "last": {
-  "at": "2026-11-30T21:13:55.599Z",
-  "date": "2026-11-30",
+  "at": "2026-12-04T16:52:54.137Z",
+  "date": "2026-12-04",
   "spot": {
    "XAG": {
-    "mid": 39.55,
-    "source": "tavex"
-   },
-   "XAU": {
-    "mid": 3333.85,
+    "mid": 42.665,
     "source": "tavex"
    },
    "XPT": {
-    "mid": 1207.75,
+    "mid": 1265.76,
+    "source": "tavex"
+   },
+   "XAU": {
+    "mid": 3475.45,
     "source": "tavex"
    }
   },
   "products": {
+   "tavex-silver-maple-1oz": {
+    "sell": 60.82,
+    "buy": 45.55
+   },
    "tavex-gold-1g-subscription": {
-    "sell": 122,
-    "buy": 111
+    "sell": 127,
+    "buy": 116
+   },
+   "tavex-gold-0.25g": {
+    "sell": 33,
+    "buy": 33
    },
    "tavex-platinum-kangaroo-1oz": {
     "sell": null,
-    "buy": 1385
-   },
-   "tavex-gold-0.25g": {
-    "sell": 32,
-    "buy": 32
-   },
-   "tavex-silver-maple-1oz": {
-    "sell": 56.44,
-    "buy": 42.27
+    "buy": 1453
    },
    "topgold-gold-0.5g-valcambi": {
     "sell": 82,
