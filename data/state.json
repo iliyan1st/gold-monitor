@@ -1,38 +1,38 @@
 {
  "lastSlot": "2026-12-04 18",
  "dayOpen": {
-  "at": "2026-12-07T21:43:44.747Z",
-  "date": "2026-12-07",
+  "at": "2026-12-08T20:15:25.137Z",
+  "date": "2026-12-08",
   "spot": {
    "XAU": {
-    "mid": 3476.55,
-    "source": "tavex"
-   },
-   "XPT": {
-    "mid": 1266.36,
+    "mid": 3465.45,
     "source": "tavex"
    },
    "XAG": {
-    "mid": 41.715,
+    "mid": 41.605,
+    "source": "tavex"
+   },
+   "XPT": {
+    "mid": 1241.93,
     "source": "tavex"
    }
   },
   "products": {
    "tavex-gold-1g-subscription": {
     "sell": 127,
-    "buy": 116
+    "buy": 115
    },
    "tavex-platinum-kangaroo-1oz": {
     "sell": null,
-    "buy": 1451
+    "buy": 1426
    },
    "tavex-gold-0.25g": {
     "sell": 33,
     "buy": 33
    },
    "tavex-silver-maple-1oz": {
-    "sell": 59.57,
-    "buy": 44.6
+    "sell": 59.47,
+    "buy": 44.53
    },
    "topgold-gold-0.5g-valcambi": {
     "sell": 82,
@@ -54,38 +54,38 @@
   "errors": []
  },
  "last": {
-  "at": "2026-12-07T21:43:44.747Z",
-  "date": "2026-12-07",
+  "at": "2026-12-08T20:15:25.137Z",
+  "date": "2026-12-08",
   "spot": {
    "XAU": {
-    "mid": 3476.55,
-    "source": "tavex"
-   },
-   "XPT": {
-    "mid": 1266.36,
+    "mid": 3465.45,
     "source": "tavex"
    },
    "XAG": {
-    "mid": 41.715,
+    "mid": 41.605,
+    "source": "tavex"
+   },
+   "XPT": {
+    "mid": 1241.93,
     "source": "tavex"
    }
   },
   "products": {
    "tavex-gold-1g-subscription": {
     "sell": 127,
-    "buy": 116
+    "buy": 115
    },
    "tavex-platinum-kangaroo-1oz": {
     "sell": null,
-    "buy": 1451
+    "buy": 1426
    },
    "tavex-gold-0.25g": {
     "sell": 33,
     "buy": 33
    },
    "tavex-silver-maple-1oz": {
-    "sell": 59.57,
-    "buy": 44.6
+    "sell": 59.47,
+    "buy": 44.53
    },
    "topgold-gold-0.5g-valcambi": {
     "sell": 82,
@@ -106,5 +106,5 @@
   },
   "errors": []
  },
- "summarySentOn": "2026-12-07"
+ "summarySentOn": "2026-12-08"
 }
