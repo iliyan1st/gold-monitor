@@ -1,38 +1,38 @@
 {
  "lastSlot": "2026-12-04 18",
  "dayOpen": {
-  "at": "2026-12-17T20:29:11.168Z",
-  "date": "2026-12-17",
+  "at": "2026-12-18T20:27:41.128Z",
+  "date": "2026-12-18",
   "spot": {
-   "XAU": {
-    "mid": 3459.15,
+   "XPT": {
+    "mid": 1247.79,
     "source": "tavex"
    },
    "XAG": {
-    "mid": 40.645,
+    "mid": 40.095,
     "source": "tavex"
    },
-   "XPT": {
-    "mid": 1240.32,
+   "XAU": {
+    "mid": 3420.9,
     "source": "tavex"
    }
   },
   "products": {
    "tavex-gold-1g-subscription": {
-    "sell": 127,
-    "buy": 115
+    "sell": 125,
+    "buy": 114
+   },
+   "tavex-platinum-kangaroo-1oz": {
+    "sell": null,
+    "buy": 1426
    },
    "tavex-gold-0.25g": {
     "sell": 33,
     "buy": 33
    },
    "tavex-silver-maple-1oz": {
-    "sell": 58.13,
-    "buy": 43.5
-   },
-   "tavex-platinum-kangaroo-1oz": {
-    "sell": null,
-    "buy": 1422
+    "sell": 57.28,
+    "buy": 42.89
    },
    "topgold-gold-0.5g-valcambi": {
     "sell": 82,
@@ -54,38 +54,38 @@
   "errors": []
  },
  "last": {
-  "at": "2026-12-17T20:29:11.168Z",
-  "date": "2026-12-17",
+  "at": "2026-12-18T20:27:41.128Z",
+  "date": "2026-12-18",
   "spot": {
-   "XAU": {
-    "mid": 3459.15,
+   "XPT": {
+    "mid": 1247.79,
     "source": "tavex"
    },
    "XAG": {
-    "mid": 40.645,
+    "mid": 40.095,
     "source": "tavex"
    },
-   "XPT": {
-    "mid": 1240.32,
+   "XAU": {
+    "mid": 3420.9,
     "source": "tavex"
    }
   },
   "products": {
    "tavex-gold-1g-subscription": {
-    "sell": 127,
-    "buy": 115
+    "sell": 125,
+    "buy": 114
+   },
+   "tavex-platinum-kangaroo-1oz": {
+    "sell": null,
+    "buy": 1426
    },
    "tavex-gold-0.25g": {
     "sell": 33,
     "buy": 33
    },
    "tavex-silver-maple-1oz": {
-    "sell": 58.13,
-    "buy": 43.5
-   },
-   "tavex-platinum-kangaroo-1oz": {
-    "sell": null,
-    "buy": 1422
+    "sell": 57.28,
+    "buy": 42.89
    },
    "topgold-gold-0.5g-valcambi": {
     "sell": 82,
@@ -106,5 +106,5 @@
   },
   "errors": []
  },
- "summarySentOn": "2026-12-17"
+ "summarySentOn": "2026-12-18"
 }
