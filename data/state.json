@@ -1,38 +1,38 @@
 {
  "lastSlot": "2026-12-21 18",
  "dayOpen": {
-  "at": "2026-12-21T17:49:46.569Z",
-  "date": "2026-12-21",
+  "at": "2026-12-22T21:23:32.135Z",
+  "date": "2026-12-22",
   "spot": {
-   "XAG": {
-    "mid": 39.385,
+   "XAU": {
+    "mid": 3362.85,
     "source": "tavex"
    },
-   "XAU": {
-    "mid": 3387.45,
+   "XAG": {
+    "mid": 38.765,
     "source": "tavex"
    },
    "XPT": {
-    "mid": 1241.79,
+    "mid": 1237.6,
     "source": "tavex"
    }
   },
   "products": {
    "tavex-gold-1g-subscription": {
-    "sell": 124,
-    "buy": 113
+    "sell": 123,
+    "buy": 112
+   },
+   "tavex-silver-maple-1oz": {
+    "sell": 55.33,
+    "buy": 41.43
+   },
+   "tavex-platinum-kangaroo-1oz": {
+    "sell": null,
+    "buy": 1417
    },
    "tavex-gold-0.25g": {
     "sell": 32,
     "buy": 32
-   },
-   "tavex-silver-maple-1oz": {
-    "sell": 56.24,
-    "buy": 42.13
-   },
-   "tavex-platinum-kangaroo-1oz": {
-    "sell": null,
-    "buy": 1420
    },
    "topgold-gold-0.5g-valcambi": {
     "sell": 82,
@@ -54,38 +54,38 @@
   "errors": []
  },
  "last": {
-  "at": "2026-12-21T17:49:46.569Z",
-  "date": "2026-12-21",
+  "at": "2026-12-22T21:23:32.135Z",
+  "date": "2026-12-22",
   "spot": {
-   "XAG": {
-    "mid": 39.385,
+   "XAU": {
+    "mid": 3362.85,
     "source": "tavex"
    },
-   "XAU": {
-    "mid": 3387.45,
+   "XAG": {
+    "mid": 38.765,
     "source": "tavex"
    },
    "XPT": {
-    "mid": 1241.79,
+    "mid": 1237.6,
     "source": "tavex"
    }
   },
   "products": {
    "tavex-gold-1g-subscription": {
-    "sell": 124,
-    "buy": 113
+    "sell": 123,
+    "buy": 112
+   },
+   "tavex-silver-maple-1oz": {
+    "sell": 55.33,
+    "buy": 41.43
+   },
+   "tavex-platinum-kangaroo-1oz": {
+    "sell": null,
+    "buy": 1417
    },
    "tavex-gold-0.25g": {
     "sell": 32,
     "buy": 32
-   },
-   "tavex-silver-maple-1oz": {
-    "sell": 56.24,
-    "buy": 42.13
-   },
-   "tavex-platinum-kangaroo-1oz": {
-    "sell": null,
-    "buy": 1420
    },
    "topgold-gold-0.5g-valcambi": {
     "sell": 82,
@@ -106,5 +106,5 @@
   },
   "errors": []
  },
- "summarySentOn": "2026-12-18"
+ "summarySentOn": "2026-12-22"
 }
