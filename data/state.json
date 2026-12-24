@@ -1,38 +1,38 @@
 {
  "lastSlot": "2026-12-21 18",
  "dayOpen": {
-  "at": "2026-12-23T21:14:05.331Z",
-  "date": "2026-12-23",
+  "at": "2026-12-24T21:14:35.158Z",
+  "date": "2026-12-24",
   "spot": {
-   "XAG": {
-    "mid": 39.365,
+   "XAU": {
+    "mid": 3392,
     "source": "tavex"
    },
-   "XAU": {
-    "mid": 3393.5,
+   "XAG": {
+    "mid": 39.695,
     "source": "tavex"
    },
    "XPT": {
-    "mid": 1273.88,
+    "mid": 1299.01,
     "source": "tavex"
    }
   },
   "products": {
-   "tavex-gold-0.25g": {
-    "sell": 32,
-    "buy": 32
-   },
    "tavex-gold-1g-subscription": {
-    "sell": 124,
+    "sell": 125,
     "buy": 113
    },
-   "tavex-silver-maple-1oz": {
-    "sell": 56.27,
-    "buy": 42.13
+   "tavex-gold-0.25g": {
+    "sell": 33,
+    "buy": 32
    },
    "tavex-platinum-kangaroo-1oz": {
     "sell": null,
-    "buy": 1455
+    "buy": 1482
+   },
+   "tavex-silver-maple-1oz": {
+    "sell": 56.66,
+    "buy": 42.43
    },
    "topgold-gold-0.5g-valcambi": {
     "sell": 82,
@@ -54,38 +54,38 @@
   "errors": []
  },
  "last": {
-  "at": "2026-12-23T21:14:05.331Z",
-  "date": "2026-12-23",
+  "at": "2026-12-24T21:14:35.158Z",
+  "date": "2026-12-24",
   "spot": {
-   "XAG": {
-    "mid": 39.365,
+   "XAU": {
+    "mid": 3392,
     "source": "tavex"
    },
-   "XAU": {
-    "mid": 3393.5,
+   "XAG": {
+    "mid": 39.695,
     "source": "tavex"
    },
    "XPT": {
-    "mid": 1273.88,
+    "mid": 1299.01,
     "source": "tavex"
    }
   },
   "products": {
-   "tavex-gold-0.25g": {
-    "sell": 32,
-    "buy": 32
-   },
    "tavex-gold-1g-subscription": {
-    "sell": 124,
+    "sell": 125,
     "buy": 113
    },
-   "tavex-silver-maple-1oz": {
-    "sell": 56.27,
-    "buy": 42.13
+   "tavex-gold-0.25g": {
+    "sell": 33,
+    "buy": 32
    },
    "tavex-platinum-kangaroo-1oz": {
     "sell": null,
-    "buy": 1455
+    "buy": 1482
+   },
+   "tavex-silver-maple-1oz": {
+    "sell": 56.66,
+    "buy": 42.43
    },
    "topgold-gold-0.5g-valcambi": {
     "sell": 82,
@@ -106,5 +106,5 @@
   },
   "errors": []
  },
- "summarySentOn": "2026-12-23"
+ "summarySentOn": "2026-12-24"
 }
